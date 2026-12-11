@@ -1,5 +1,5 @@
 
-# Healthcare SQL Server to ADLS Gen2 Parquet Migration
+# SQL Server to ADLS Gen2 Parquet Migration
 
 A metadata-driven healthcare data migration project built on Microsoft
 Azure. The solution extracts healthcare relational data from an
